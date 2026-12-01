@@ -31,3 +31,5 @@ You can inherit the PredictedSpawn component for overrides to customize predicte
 ### Using Predicted Spawning
 
 Once enabled globally and per your desired objects predicted spawning and despawning may be used on clients as though they were the server. All of the same spawn and despawn methods work, including even specifying who may own the object when spawned.
+
+For a walkthrough of customizing and validating predicted spawns, see the [Custom Predicted Spawning tutorial](../../../../tutorials/simple/custom-predicted-spawning.md).

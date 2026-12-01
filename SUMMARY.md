@@ -46,6 +46,7 @@
     * [Spawning Players on Scene Load](tutorials/simple/making-a-custom-player-spawner/on-scene-load.md)
   * [Making a Loading Screen](tutorials/simple/making-a-loading-screen.md)
   * [Making a Custom Authenticator](tutorials/simple/making-a-custom-authenticator.md)
+  * [Custom Predicted Spawning](tutorials/simple/custom-predicted-spawning.md)
   * [Testing with Multiple Editors](tutorials/simple/testing-with-multiple-editors.md)
   * [Simulating Bad Network Connections](tutorials/simple/simulating-bad-network-connections.md)
   * [Building a Dedicated Server](tutorials/simple/building-a-dedicated-server.md)

@@ -17,6 +17,7 @@ There are many transports available, some are maintained by the Fish-Networking 
 * [Blitz Relay For FishNet](../../fishnet-building-blocks/transports/fishyblitzrelay.md) (self-hosted relay)
 * [FishySteamworks](../../fishnet-building-blocks/transports/fishysteamworks.md) (Steamworks.NET)
 * [Fishpunch](../../fishnet-building-blocks/transports/fishpunch-steam.md) (Facepunch.Steamworks)
+* [Heathen Steamworks](../../fishnet-building-blocks/transports/heathen-steamworks.md) (Steam Networking Sockets)
 * [FishyFacepunch](../../fishnet-building-blocks/transports/fishyfacepunch-steam.md) (Facepunch.Steamworks)
 * [FishyEOS](../../fishnet-building-blocks/transports/fishyeos-epic-online-services.md) (Epic Online Services)
 * [FishyUnityTransport](../../fishnet-building-blocks/transports/fishyunitytransport.md) (Unity Transport)

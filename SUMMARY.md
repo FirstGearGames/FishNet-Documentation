@@ -22,6 +22,7 @@
 
 ## Tutorials
 
+* [Learning Pathway](tutorials/learning-pathway.md)
 * [Getting Started](tutorials/getting-started/README.md)
   * [Installing Fish-Networking](tutorials/getting-started/installing-fish-networking.md)
   * [Getting Connected](tutorials/getting-started/getting-connected.md)

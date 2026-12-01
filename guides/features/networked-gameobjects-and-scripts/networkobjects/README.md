@@ -41,3 +41,31 @@ Scene objects cannot be marked as global. All global objects must be instantiate
 Any [**NetworkObject**](../../networked-gameobjects-and-scripts/networkobjects/README.md) that are a child of another **NetworkObject** will considered a "**Nested NetworkObject**" in these guides going forward.\
 \
 "IsNested" property will be marked true on the attached **NetworkObject** component internally.
+
+## Parenting NetworkObjects at runtime
+
+To make a spawned **NetworkObject** a child of another at runtime, use `SetParent` on the **NetworkObject** instead of Unity's `transform.SetParent`. To remove it from its parent, use `UnsetParent`.
+
+```csharp
+// Attach the sword to the player's hand.
+swordNob.SetParent(handNetworkBehaviour);
+
+// Or use a NetworkObject. Its first NetworkBehaviour becomes the parent.
+swordNob.SetParent(playerNob);
+
+// Detach the sword again.
+swordNob.UnsetParent();
+```
+
+Some rules apply:
+
+* The new parent must have a **NetworkBehaviour** on the same GameObject. If you want to parent to a GameObject which has no scripts of its own, such as a hand bone, add an **EmptyNetworkBehaviour** component to it.
+* The object being parented must also have at least one **NetworkBehaviour**.
+* Nested NetworkObjects which were spawned as part of a prefab cannot change their parent. Nested scene NetworkObjects can.
+* Parenting changes the object's observers to match its new root, so the object will be visible to the same clients as its new parent.
+
+`SetParent` only changes the parent locally. To have the change sent to other clients, add a [NetworkTransform](../../../../fishnet-building-blocks/components/network-transform.md) to the object with **Synchronize Parents** enabled, and call `SetParent` on the side which has authority over the NetworkTransform: the server, or the owner when the NetworkTransform is client authoritative. Clients which join later will receive the current parent when the object is spawned for them.
+
+{% hint style="warning" %}
+If the parent is changed with `transform.SetParent` instead, the NetworkTransform will log a warning, and the parent will not be tracked correctly by FishNet.
+{% endhint %}

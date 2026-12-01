@@ -134,6 +134,7 @@
     * [Custom Comparers](guides/features/prediction/custom-comparers.md)
     * [PredictionRigidbody](guides/features/prediction/predictionrigidbody.md)
     * [Using NetworkColliders](guides/features/prediction/using-networkcolliders.md)
+  * [Physics in Networking](guides/features/physics-in-networking.md)
   * [Lag Compensation](guides/features/lag-compensation/README.md)
     * [States](guides/features/lag-compensation/states.md)
     * [Raycast](guides/features/lag-compensation/raycast.md)

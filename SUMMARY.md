@@ -34,6 +34,7 @@
     * [Instantiating a Local Camera](tutorials/getting-started/setting-up-a-camera/instantiating-a-local-camera.md)
     * [Using the Scene Camera](tutorials/getting-started/setting-up-a-camera/using-the-scene-camera.md)
     * [Basic Setup with Cinemachine](tutorials/getting-started/setting-up-a-camera/basic-setup-with-cinemachine.md)
+    * [First Person Camera and Arms](tutorials/getting-started/setting-up-a-camera/first-person-camera-and-arms.md)
   * [Connecting to Remote Devices](tutorials/getting-started/connecting-to-remote-devices.md)
   * [Beyond the Basics](tutorials/getting-started/commonly-used-guides.md)
 * [Common Tasks](tutorials/simple/README.md)

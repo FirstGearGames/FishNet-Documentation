@@ -6,7 +6,11 @@ description: >-
 
 # SyncVar
 
-SyncVars are used to synchronize a single field. Your field can be virtually anything: a value type, struct, or class. To utilize a SyncVar you must implement your type as a SyncVar class
+SyncVars are used to synchronize a single field. Your field can be virtually anything: a value type, struct, or class. To utilize a SyncVar you must implement your type as a SyncVar class.
+
+{% hint style="info" %}
+All C# primitives (`int`, `float`, `bool`, `string`, and so on), common Unity types such as `Vector3` and `Quaternion`, and your own structs and classes made from these are supported. See [Supported types](../../data-serialization/#supported-types) for the full list, and for the types which cannot be synchronized without a custom serializer.
+{% endhint %}
 
 ```csharp
 public class YourClass : NetworkBehaviour

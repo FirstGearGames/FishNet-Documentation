@@ -12,7 +12,7 @@ SyncVar Values will be reset before `OnDestroy` runs on the object, so you won't
 
 By altering the **SendRate,** you can slow down how often SyncTypes can at most often sync their changes. This can be useful if you make several changes in quick succession and only want the latest change to be sent every couple of seconds for example. The values are per second, and setting a SendRate of `0f` will allow SyncTypes to send changes as often as possible, which is every network tick if your game is running on a [non-variable timing mode](../../../../fishnet-building-blocks/components/managers/time-manager.md#timing-type).&#x20;
 
-SyncTypes will also [automatically generate serializers](../../data-serialization/) for custom types.
+SyncTypes will also [automatically generate serializers](../../data-serialization/) for custom types. See [Supported types](../../data-serialization/#supported-types) for the full list of types SyncTypes can hold, and which types are not supported.
 
 {% hint style="info" %}
 When SyncTypes are set to use reliable messaging (the default), their changes will arrive on clients in the reverse order that they are defined inside the script. This is due to the way the code generation works.

@@ -45,6 +45,7 @@
     * [Spawning Players When Set Number of Players Joined](tutorials/simple/making-a-custom-player-spawner/set-player-number.md)
     * [Spawning Players on Scene Load](tutorials/simple/making-a-custom-player-spawner/on-scene-load.md)
   * [Making a Loading Screen](tutorials/simple/making-a-loading-screen.md)
+  * [Making a Custom Authenticator](tutorials/simple/making-a-custom-authenticator.md)
   * [Testing with Multiple Editors](tutorials/simple/testing-with-multiple-editors.md)
   * [Simulating Bad Network Connections](tutorials/simple/simulating-bad-network-connections.md)
   * [Building a Dedicated Server](tutorials/simple/building-a-dedicated-server.md)

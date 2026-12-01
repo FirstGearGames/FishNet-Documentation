@@ -59,7 +59,11 @@ The execution order of spawn related callbacks is constant, but some callbacks m
 Unity Awake and OnEnable callbacks will always occur before any network activity.
 {% endhint %}
 
-<figure><picture><source srcset="../../../.gitbook/assets/network-behaviour-callbacks-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/network-behaviour-callbacks-light.svg" alt=""></picture><figcaption><p>Created by Winterbolt</p></figcaption></figure>
+<figure><picture><source srcset="../../../.gitbook/assets/network-behaviour-callback-order-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/network-behaviour-callback-order-light.svg" alt="NetworkBehaviour callback order on a dedicated server, a client, and a host"></picture><figcaption><p>NetworkBehaviour callback order when spawning and despawning</p></figcaption></figure>
+
+{% hint style="info" %}
+On the host, `OnStartNetwork` and `OnStopNetwork` only run once. `OnStartClient` runs when the host client receives the spawn, after the server callbacks, and `OnStopNetwork` runs after `OnStopClient`. SyncVar values are already set when `OnStartClient` runs, but their `OnChange` callbacks for the client run after it.
+{% endhint %}
 
 To begin we will cover the server side callbacks.
 

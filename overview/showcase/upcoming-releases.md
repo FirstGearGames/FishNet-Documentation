@@ -38,7 +38,7 @@ Loss Prevention is a social deduction game where you can shoplift your local gro
 
 Build a cabin on a raft with your friends and fish for dinner off the deck while someone else steers. The free Steam demo gives you three pine islands to explore, and you can sail your whole house from one to the next. In the full game, you can hitch that same raft to a homemade seaplane and tow it to a new coast.
 
-{% embed url="https://www.youtube.com/watch?v=X4k54obtD_M" %}
+{% embed url="https://youtu.be/oyhLlyyO14o" %}
 
 {% embed url="https://store.steampowered.com/app/5535110/Barely_Civilized/" %}
 

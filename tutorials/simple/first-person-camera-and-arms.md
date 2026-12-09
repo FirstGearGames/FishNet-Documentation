@@ -6,7 +6,7 @@ description: >-
 
 # First Person Camera and Arms
 
-First person games are very sensitive to camera jitter, since the camera is the player's whole view of the world. This guide shows a setup which stays smooth with ticked movement and [client-side prediction](../../../guides/features/prediction/), where the player's root can be corrected during reconciliation.
+First person games are very sensitive to camera jitter, since the camera is the player's whole view of the world. This guide shows a setup which stays smooth with ticked movement and [client-side prediction](../../guides/features/prediction/), where the player's root can be corrected during reconciliation.
 
 The setup is made up of three parts:
 
@@ -18,7 +18,7 @@ The setup is made up of three parts:
 
 Objects moved on the network tick, and especially predicted objects, move in steps and can be snapped to a corrected position during a reconcile. If the camera is a child of the player's root, every one of those steps and corrections is felt directly by the camera.
 
-Instead, a [NetworkTickSmoother](../../../fishnet-building-blocks/components/tick-smoothers/networkticksmoother.md) smooths an empty target object between ticks, and the camera follows that target every frame. The camera never touches the networked root directly.
+Instead, a [NetworkTickSmoother](../../fishnet-building-blocks/components/tick-smoothers/networkticksmoother.md) smooths an empty target object between ticks, and the camera follows that target every frame. The camera never touches the networked root directly.
 
 ## Setting up the player prefab
 
@@ -35,7 +35,7 @@ Don't place the arm rig, or any other visuals which should follow the camera, on
 
 ## Setting up the camera
 
-Create a camera prefab which is not a child of the player, and spawn it locally for the owner only, as shown in [Instantiating a Local Camera](instantiating-a-local-camera.md). Place your first person arm rig as a child of this camera, so the arms always move exactly with the view.
+Create a camera prefab which is not a child of the player, and spawn it locally for the owner only, as shown in [Instantiating a Local Camera](../getting-started/setting-up-a-camera/instantiating-a-local-camera.md). Place your first person arm rig as a child of this camera, so the arms always move exactly with the view.
 
 The camera follows the target in `LateUpdate`, so it moves after the smoother has updated the target for that frame.
 
@@ -124,7 +124,7 @@ Assign the **CameraTarget** object to `_cameraTarget` in the inspector. Because 
 
 Looking around should feel instant, so rather than smoothing the root's rotation between ticks, the root is turned in `Update` and the camera reads that rotation in `LateUpdate`. This is why unchecking **Rotation** under the smoother's **Smoothed Properties** is often a good idea: the camera already gets an up to date rotation every frame.
 
-If your player uses [client-side prediction](../../../guides/features/prediction/), the server also needs to know which way the player is facing. Send the root's yaw as part of your replicate data, and apply it to the root inside your replicate method, so that the server and reconciles end up with the same rotation the owner is already showing.
+If your player uses [client-side prediction](../../guides/features/prediction/), the server also needs to know which way the player is facing. Send the root's yaw as part of your replicate data, and apply it to the root inside your replicate method, so that the server and reconciles end up with the same rotation the owner is already showing.
 
 ## Summary
 

@@ -14,7 +14,7 @@ If you are new to multiplayer games, start by learning the core ideas and the wo
 
 * [Fundamentals](../guides/high-level-overview/fundamentals.md): how a networked game works at a high level.
 * [Networking Models](../guides/high-level-overview/networking-models.md): dedicated servers, listen servers, and peer to peer.
-* [Server, Client, Host](../guides/high-level-overview/terminology/server-client-host.md) and [Communicating](../guides/high-level-overview/terminology/communicating.md): the terms you'll see on almost every page.
+* [Server, Client, Host](../guides/high-level-overview/terminology/server-client-host.md) go over some of the terms you'll see on almost every page.
 
 ## 2. Build your first networked project
 
@@ -56,7 +56,3 @@ Fast-paced games need to hide latency. These topics are more advanced, so make s
 
 * [Building a Dedicated Server](simple/building-a-dedicated-server.md) and [Server Hosting](../guides/server-hosting/): getting your server online.
 * [Troubleshooting](../guides/troubleshooting/): what to do when something isn't working, and where to ask for help.
-
-{% hint style="success" %}
-Want to see how a complete game is put together? Take a look at the [Complete Games](complete-games.md) and the [Demos](../guides/demos.md) included with FishNet.
-{% endhint %}

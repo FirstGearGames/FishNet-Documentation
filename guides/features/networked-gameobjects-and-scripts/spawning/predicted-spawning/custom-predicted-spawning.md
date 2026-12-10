@@ -8,7 +8,7 @@ description: >-
 
 Predicted spawning lets a client spawn an object locally and use it right away, without waiting for the server to answer. This is useful when waiting a full round trip would feel bad, such as a client firing a projectile or placing a building. The server still has the final say, and in this tutorial you will use that to decide who may spawn and despawn an object.
 
-To learn how predicted spawning works in general, see the [predicted spawning guide](../../guides/features/networked-gameobjects-and-scripts/spawning/predicted-spawning.md).
+To learn how predicted spawning works in general, see the [predicted spawning guide](README.md).
 
 ## Prerequisites
 
@@ -16,7 +16,7 @@ To learn how predicted spawning works in general, see the [predicted spawning gu
 {% step %}
 ### Enable predicted spawning on the ServerManager
 
-Select your [ServerManager](../../fishnet-building-blocks/components/managers/server-manager.md) and check **Allow Predicted Spawning**. If a client sends a predicted spawn while this is disabled, the server kicks that client.
+Select your [ServerManager](../../../../../fishnet-building-blocks/components/managers/server-manager.md) and check **Allow Predicted Spawning**. If a client sends a predicted spawn while this is disabled, the server kicks that client.
 
 **Reserved Object Ids** controls how many ObjectIds are reserved for each client's predicted spawns. Raise it if clients need to spawn many objects before the server responds.
 {% endstep %}
@@ -30,7 +30,7 @@ The prefab you want to predicted spawn must be a NetworkObject within your spawn
 {% step %}
 ### Use a PredictedSpawn component on the prefab
 
-The prefab needs a [PredictedSpawn](../../fishnet-building-blocks/components/prediction/predictedspawn.md) component, or a component which inherits from it. Next you will create that component.
+The prefab needs a [PredictedSpawn](../../../../../fishnet-building-blocks/components/prediction/predictedspawn.md) component, or a component which inherits from it. Next you will create that component.
 {% endstep %}
 {% endstepper %}
 
@@ -171,4 +171,4 @@ If a client runs out of reserved ObjectIds, the spawn fails on the client with a
 * Predicted spawns sent while the feature is disabled, or for objects which do not allow it, are treated as exploit attempts and the client is kicked. Return false from your overrides for requests which are merely not allowed.
 * You can call `SetAllowSpawning` and `SetAllowDespawning` at runtime, for example to disable spawning while a player is dead. Set them on both the client and the server.
 * Predicted spawning cannot currently be nested, and prefabs containing nested NetworkObjects are not supported.
-* You can send extra data with the spawn using [spawn payloads](../../guides/features/networked-gameobjects-and-scripts/spawning/spawn-payloads.md).
+* You can send extra data with the spawn using [spawn payloads](../spawn-payloads.md).

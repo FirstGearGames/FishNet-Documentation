@@ -2,7 +2,7 @@
 
 There are no restrictions for personal and commercial use. Fish-Networking does not limit concurrent users. 
 
-Fish-Networking Free is under an open source license: 
+Fish-Networking Free is under an open source license: [https://github.com/FirstGearGames/FishNet/blob/main/LICENSE.md](https://github.com/FirstGearGames/FishNet/blob/main/LICENSE.md).
 
 Pro has a separate license: [https://github.com/FirstGearGames/FishNet/blob/main/License.Pro.md](https://github.com/FirstGearGames/FishNet/blob/main/License.Pro.md).
 

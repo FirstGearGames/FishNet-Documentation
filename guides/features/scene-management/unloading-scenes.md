@@ -53,3 +53,27 @@ The [**SceneManager**](../../../fishnet-building-blocks/components/managers/scen
 ### Events
 
 Make sure to check out the [**Scene Events**](scene-events.md) that you can subscribe to to give better control over your game.
+
+### Freeing memory after scene changes
+
+FishNet loads scenes additively and unloads them with `UnloadSceneAsync`, including when scenes are replaced. Unlike loading a scene in Unity's single mode, this does not free the assets the old scenes were using, such as textures, meshes, and audio. They stay in memory until `Resources.UnloadUnusedAssets` is called, which can cause memory use to keep growing as players move between scenes.
+
+Call `Resources.UnloadUnusedAssets` yourself once scene changes are done, for example in the `SceneManager.OnLoadEnd` or `SceneManager.OnUnloadEnd` events. It can cause a short hitch, so a good time to call it is while a loading screen is still showing.
+
+```csharp
+private void OnEnable()
+{
+    InstanceFinder.SceneManager.OnLoadEnd += SceneManager_OnLoadEnd;
+}
+
+private void OnDisable()
+{
+    if (InstanceFinder.SceneManager != null)
+        InstanceFinder.SceneManager.OnLoadEnd -= SceneManager_OnLoadEnd;
+}
+
+private void SceneManager_OnLoadEnd(SceneLoadEndEventArgs args)
+{
+    Resources.UnloadUnusedAssets();
+}
+```

@@ -14,6 +14,10 @@ This component does not align with our Client-Side prediction API. You may still
 
 You may place as many NetworkAnimators as you like on children or root. When an animator is not specified on the Animator field the first one on the same object is used.
 
+{% hint style="warning" %}
+Disabling the **NetworkAnimator** component does not stop it from synchronizing. It keeps sending and receiving changes for as long as its NetworkObject is spawned. To stop synchronizing, disable the **Animator** component instead, with **Synchronize When Disabled** turned off.
+{% endhint %}
+
 {% hint style="success" %}
 Check out the API page for specific methods, and properties [here](https://fish-networking.com/FishNet/api/api/FishNet.Component.Animating.NetworkAnimator.html).
 {% endhint %}

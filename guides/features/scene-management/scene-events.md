@@ -14,9 +14,16 @@ Scene events video guide
 
 There are a variety of events within SceneManager to help with your development. The order in which events are invoked is reliable.
 
-This diagram represents which order events can be expected to run. You may also find this diagram within your Fish-Networking import under Example/All/SceneManager.
+This diagram represents which order events can be expected to run.
 
-![SceneManager event order](../../../.gitbook/assets/scenemanager-event-diagram.png)
+<figure><picture><source srcset="../../../.gitbook/assets/scenemanager-event-order-dark.svg" media="(prefers-color-scheme: dark)"><img src="../../../.gitbook/assets/scenemanager-event-order-light.svg" alt="SceneManager event order on the server and client"></picture><figcaption><p>SceneManager event order</p></figcaption></figure>
+
+Some details the diagram simplifies:
+
+* `OnQueueStart` runs when the first queued action starts, not when you call the load or unload method. The server's `OnQueueEnd` does not wait for clients to finish.
+* The server sends each action to clients once it has finished loading or unloading the scenes, just before its own `OnLoadEnd` or `OnUnloadEnd`.
+* Clients only tell the server when they have finished loading. Unloads are not reported back.
+* When loading with `ReplaceScenes`, the replaced scenes are unloaded as part of the load, without `OnUnloadStart` or `OnUnloadEnd`. Their names are listed in the `OnLoadEnd` event arguments.
 
 {% hint style="info" %}
 Notice that client and server process queues and events exactly the same. OnClientPresence change is a special exception, as discussed below.

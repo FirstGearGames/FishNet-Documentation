@@ -38,6 +38,10 @@ Check out the API page for more specific methods, properties, and events [here](
 
 > Determines the order in which **NetworkObjects** spawned in the same tick will run their [initialization callbacks](../../guides/features/networked-gameobjects-and-scripts/network-behaviour-guides.md#callbacks). A lower value will have higher priority and execute first. The default value is 0 and negative values are allowed. On the server or clientHost, this value is not used and initialization order dependent upon the order Spawn is called.
 
+{% hint style="info" %}
+Initialize Order only applies across the network. It sorts objects when the server sends them to clients, so it controls the order they initialize on the receiving clients. It does not change the order objects initialize locally on the side calling Spawn; there, objects initialize in the order Spawn is called. The exception is scene NetworkObjects, which the server also initializes in Initialize Order when a scene loads.
+{% endhint %}
+
 :gear: **Prevent Despawn On Disconnect**
 
 > This will ensure the object will not be destroyed or despawned when the owning client disconnects.

@@ -8,6 +8,10 @@ description: >-
 
 Using a SyncList is done the same as with a normal List.
 
+{% hint style="info" %}
+A SyncList can hold any type FishNet can serialize. See [Supported types](../../data-serialization/#supported-types) for the full list.
+{% endhint %}
+
 Network callbacks on SyncList do have a little more information than SyncVars. Other non-SyncVar SyncTypes also have their own unique callbacks. The example below demonstrates a SyncList callback.&#x20;
 
 ```csharp

@@ -8,7 +8,7 @@ description: >-
 
 ## Description
 
-Fishworks.NET is a community transport that connects FishNet to Steam Networking Sockets using [Steamworks.NET](https://github.com/rlabrecque/Steamworks.NET).\
+Fishworks.NET is a transport that connects FishNet to Steam Networking Sockets using [Steamworks.NET](https://github.com/rlabrecque/Steamworks.NET).\
 \
 Players can host and join each other by SteamID through Valve's relay, dedicated servers can run on Steam's game server interface by Fake IP or public port, and clients can also connect directly by IPv4 or IPv6 address.
 

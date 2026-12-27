@@ -231,6 +231,7 @@
   * [Blitz Relay for FishNet](fishnet-building-blocks/transports/fishyblitzrelay.md)
   * [FishyUnityTransport](fishnet-building-blocks/transports/fishyunitytransport.md)
   * [FishySteamworks (Steam)](fishnet-building-blocks/transports/fishysteamworks.md)
+  * [Fishworks.NET (Steam)](fishnet-building-blocks/transports/fishworks-net.md)
   * [FishyEOS (Epic Online Services)](fishnet-building-blocks/transports/fishyeos-epic-online-services.md)
   * [Fishpunch (Steam)](fishnet-building-blocks/transports/fishpunch-steam.md)
   * [Heathen Steamworks (Steam)](fishnet-building-blocks/transports/heathen-steamworks.md)
